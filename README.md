@@ -16,6 +16,7 @@ The project bridges electrical infrastructure project management with artificial
 - Authentication and access control.
 - Model versioning and ONNX optimization.
 - System monitoring and encrypted backups.
+- ![System Architecture](ppe-architecture.svg)
 
 ## Technology Stack
 
