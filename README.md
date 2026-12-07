@@ -65,3 +65,13 @@ The full-workflow 60-second performance target remains unmet. AI-generated resul
 ## Privacy
 
 This repository is a public engineering case study. Private datasets, worker photographs, identity documents, model weights, credentials and application source code are not distributed.
+
+## Project Demo
+
+Watch the narrated demonstration of the AI-powered electrical safety inspection system.
+
+
+
+https://github.com/user-attachments/assets/bee54d5b-301e-4b02-b305-26d7772fd857
+
+
